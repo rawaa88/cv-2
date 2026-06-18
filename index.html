@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> CV-روعه رابعه </title>
+    <!-- Bootstrap 5 RTL -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 (للأيقونات الاختيارية) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- التنسيق الخاص المطابق للصورة -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="cv-container">
+        <!-- البطاقة الرئيسية (ظل وحواف مستديرة مثل الصورة) -->
+        <div class="cv-card">
+            <!-- رأس الصفحة: الاسم والمسمى الوظيفي (كحلي) -->
+            <div class="cv-header">
+                <h1 id="cv-name">روعه عبدالرزاق رابعه</h1>
+                <p id="cv-title">مهندسة برمجيات</p>
+            </div>
+
+            <!-- محتوى البطاقة: عمودان (يمين + يسار) -->
+            <div class="cv-body">
+                <div class="row g-4">
+                    <!-- العمود الأيمن (التعليم، الخبرات، اللغات، القدرات الإضافية) -->
+                    <div class="col-md-5 right-column">
+                        <!-- التعليم -->
+                        <div class="section">
+                            <h3 class="section-title">التـعـلـيم</h3>
+                            <div id="education-content" class="section-content"></div>
+                        </div>
+
+                        <!-- الخبرات المهنية (العنوان) -->
+                        <div class="section mt-4">
+                            <h3 class="section-title">الخـبـرات المـهـنية</h3>
+                            <div id="experience-content" class="section-content"></div>
+                        </div>
+
+                        <!-- اللغات -->
+                        <div class="section mt-4">
+                            <h3 class="section-title">الـغـات</h3>
+                            <div id="languages-content" class="section-content"></div>
+                        </div>
+
+                        <!-- قدرات إضافية (حسب الصورة: متابعة حالات جديدة من حل + الخوارزميات) -->
+                        <div class="section mt-4">
+                            <h3 class="section-title">قـدرات إضافية</h3>
+                            <div id="extra-skills-content" class="section-content"></div>
+                        </div>
+                    </div>
+
+                    <!-- العمود الأيسر (المشاريع، الدورات، متابعة وحل) -->
+                    <div class="col-md-7 left-column">
+                        <!-- المشاريع العملية -->
+                        <div class="section">
+                            <h3 class="section-title">المشاريع العملية</h3>
+                            <div id="projects-content" class="section-content"></div>
+                        </div>
+
+                        <!-- الدورات التدريبية (العمادات) -->
+                        <div class="section mt-4">
+                            <h3 class="section-title">الـدورات التـدريبية</h3>
+                            <div id="courses-content" class="section-content"></div>
+                        </div>
+
+                        <!-- متابعة حالات جديدة من حل / الخوارزميات (قسم منفصل كما في الصورة) -->
+                        <div class="section mt-4">
+                            <h3 class="section-title">متابعة و حل</h3>
+                            <div id="problem-solving-content" class="section-content"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
